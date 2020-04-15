@@ -2,9 +2,11 @@ Welcome to the dotdot wiki!
 
 # Our Mission
 
-So our goal is for people to stay and chat, and as a secondary goal: make them come back.
+Our mission to is connect people across the world during coronavirus isolation.
 
-We’ll have 3 factors that we’ll measure to see if we’re doing well:
+To this we're aiming for people to stay and chat for a while and then later, to make them come back.
+
+This means measuring:
 
 - Time spent chatting/session
 - Messages sent/session
